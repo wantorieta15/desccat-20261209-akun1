@@ -11,8 +11,9 @@ characters, not only white space, a single line.
 import os
 
 ENTRY = (
-    "Milo, 14, orange and deaf in one ear, wakes me at 4:12 "
-    "by sitting on my face. I pay the rent. He owns the chair."
+    "Milo, 14, orange, deaf in his left ear, sits on my face at "
+    "4:07 every morning. I pay the rent. He owns the chair, "
+    "the bed, and the schedule."
 )
 
 
